@@ -1,1 +1,7 @@
-# Shiraya's Data Projects
+## Apps
+
+## Automations
+
+## Visualizations
+
+## Publications

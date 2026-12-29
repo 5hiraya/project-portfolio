@@ -1,5 +1,5 @@
 remote_theme: pages-themes/cayman@v0.2.0
 plugins:
 - jekyll-remote-theme
-title: Shiraya's Data Projects
+title: Shiraya's Data Project Portfolio
 description: A showcase of apps, automations, and analytics products I've developed
